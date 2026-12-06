@@ -35,6 +35,7 @@ public class Main {
             System.out.println("1. Расширенный алгоритм Евклида");
             System.out.println("2. Обратный алгоритм Евклида (a^-1 mod m)");
             System.out.println("3. Решето Эратосфена");
+            System.out.println("4. Генератор случайных чисел: статистика и побитовый тест");
             System.out.println("0. Выход");
             System.out.print("Выбор: ");
 
@@ -44,6 +45,7 @@ public class Main {
                     case "1" -> extended(in);
                     case "2" -> inverse(in);
                     case "3" -> sieve(in);
+                    case "4" -> RandomNumberLab.run(in);
                     case "0" -> {
                         return;
                     }
